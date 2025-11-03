@@ -1,0 +1,22 @@
+
+td,th/*Mettre une bordure sur les td ET les th*/
+{
+    border: 1px solid black;
+}
+table{
+    border-collapse: collapse;
+}
+table{
+    width: 25%;
+    margin-right: auto;
+}
+.RGL2{
+    color: red;
+}
+.RGL3{
+    color: green;
+}
+table{
+    width: 25%;
+    margin-right: auto;
+}

@@ -1,0 +1,123 @@
+/*==========================================================
+  1. BASE ET FOND
+==========================================================*/
+
+body {
+    font-family: 'Poppins';
+    background-color: #f8f9fa; /* Fond blanc cassé très clair */
+    color: #343a40; /* Texte noir doux (presque anthracite) */
+    padding: 0;
+    margin: 0;
+}
+
+main {
+    max-width: 850px;
+    margin: 40px auto;
+    background-color: #ffffff; /* Fond blanc pur pour la carte principale */
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); /* Ombre douce */
+    padding: 40px;
+}
+
+/*==========================================================
+  2. TYPOGRAPHIE ET ACCENTS
+==========================================================*/
+h1 {
+    color: #004d99; /* Bleu Marine foncé pour le titre principal */
+    font-weight: 700;
+    margin: 6px;
+    justify-content: center;
+}
+
+h2 {
+    color: #495057; /* Gris foncé pour les titres de section */
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 8px;
+    font-weight: 600;
+}
+
+.subtitle {
+    color: #28a745; /* Vert sobre pour le sous-titre (peut être remplacé si nécessaire) */
+    text-align: center;
+    font-size: 1.2em;
+}
+
+/* Mise en évidence du texte */
+em {
+    /* Suppression du jaune vif, remplacement par un fond gris très léger */
+    background-color: #e9ecef; 
+    font-style: normal; /* Conserve le style pour ne pas faire italique */
+    padding: 1px 4px;
+    border-radius: 3px;
+}
+
+strong {
+    /* Suppression du rouge vif, remplacement par la couleur d'accentuation */
+    color: #004d99; 
+}
+
+/*==========================================================
+  3. EN-TÊTE (HEADER) ET LOGOS
+==========================================================*/
+.page-header {
+    background-color: #ffffff;
+    padding: 20px 0;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.logo-group {
+    display: flex;
+    justify-content: space-between;
+    margin-right: 25%;
+    margin: 6px;
+}
+
+/*==========================================================
+  4. CHAMPS ET LISTES (Nettoyage des styles de listes non utilisées)
+==========================================================*/
+
+/* Positionnement des puces des listes */
+.pas_de_retrait {
+    list-style-position: inside;
+}
+
+.retrait {
+    list-style-position: outside;
+}
+
+/* Les autres classes de listes (.cercle, .carre, etc.) conservent leurs propriétés de base */
+
+/*==========================================================
+  5. INFOS PERSONNELLES (LISTE DE DÉFINITIONS)
+==========================================================*/
+.contact-details {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 15px;
+    padding: 15px 0;
+}
+
+.contact-details dt {
+    font-weight: 600;
+    color: #343a40;
+    text-align: right;
+    padding-right: 15px;
+}
+
+/* Lignes de séparation */
+hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, #ccc, #aaa, #ccc); /* Dégradé de gris doux */
+    margin: 30px 0;
+}
+.Bienvenue{
+    display: flex;
+    justify-content: center;
+
+}
+.Fayad{
+    display: flex;
+    justify-content: center;
+}

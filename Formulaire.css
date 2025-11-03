@@ -1,0 +1,113 @@
+/*==========================================================
+  1. BASE & MISE EN PAGE DU CORPS
+==========================================================*/
+body {
+    /* Style général */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa; /* Fond gris très clair */
+    margin: 0;
+    padding: 0;
+    /* Centrage du formulaire */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/*==========================================================
+  2. STYLE DU FORMULAIRE (LA CARTE)
+==========================================================*/
+form {
+    /* Dimensions et design de la carte */
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Ombre douce */
+    border-top: 5px solid #007bff; /* Barre de couleur d'accentuation */
+}
+
+h4 {
+    /* Titre d'inscription */
+    text-align: center;
+    color: #343a40;
+    margin-bottom: 25px;
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+/*==========================================================
+  3. ALIGNEMENT DES CHAMPS (NOM ET PRÉNOM)
+==========================================================*/
+.name-field {
+    /* Conteneur Flexbox pour Nom et Prénom */
+    display: flex;
+    gap: 20px; /* Espace entre les deux champs */
+    margin-bottom: 15px;
+}
+
+.name-field > div {
+    /* Chaque champ (Nom ou Prénom) prend la moitié de l'espace */
+    flex-grow: 1;
+}
+
+/*==========================================================
+  4. CHAMPS DE SAISIE (INPUT & LABEL)
+==========================================================*/
+label {
+    /* Style des étiquettes */
+    display: block; /* Force le label à prendre toute la ligne */
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #555;
+    font-size: 0.95em;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    /* Style général des champs de texte */
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ced4da; /* Bordure légère */
+    border-radius: 6px;
+    box-sizing: border-box; /* Inclusion du padding et de la bordure dans la largeur */
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+    /* Effet au focus */
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+    outline: none; /* Supprime l'outline par défaut du navigateur */
+}
+
+/*==========================================================
+  5. BOUTON DE SOUMISSION
+==========================================================*/
+input[type="submit"] {
+    /* Style du bouton */
+    width: 100%;
+    background-color: #007bff;
+    color: white;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+input[type="submit"]:hover {
+    /* Effet au survol */
+    background-color: #0056b3;
+}
+
+/*==========================================================
+  6. LIEN DE CONNEXION
+==========================================================*/

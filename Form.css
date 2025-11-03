@@ -1,0 +1,159 @@
+/*==========================================================
+  1. BASE & MISE EN PAGE DU CORPS
+==========================================================*/
+body {
+    /* Style général */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8; /* Fond gris bleu très clair */
+    margin: 20px;
+    padding: 0;
+    /* Centrage du formulaire */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Alignement en haut de l'écran */
+    min-height: 95vh;
+}
+
+form {
+    /* Conteneur principal du formulaire (la "carte") */
+    width: 100%;
+    max-width: 650px;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08); /* Ombre douce */
+    border: 1px solid #e0e0e0;
+}
+
+/*==========================================================
+  2. FIELDSET & LÉGENDES
+==========================================================*/
+fieldset {
+    border: 1px solid #dcdcdc; /* Bordure légère pour regrouper les champs */
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    transition: border-color 0.3s;
+}
+
+legend {
+    /* Style du titre de la section */
+    font-size: 1.3em;
+    font-weight: 600;
+    color: #007bff; /* Bleu principal pour l'accentuation */
+    padding: 0 10px;
+    background-color: #ffffff;
+    margin-left: -5px;
+}
+
+/*==========================================================
+  3. CHAMPS DE SAISIE (TEXT, EMAIL)
+==========================================================*/
+label {
+    /* Étiquette du champ */
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #495057;
+}
+
+input[type="text"],
+textarea {
+    /* Style général des champs */
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    box-sizing: border-box;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    font-size: 1em;
+}
+
+input:focus,
+textarea:focus {
+    /* Effet au focus */
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+    outline: none;
+}
+
+textarea {
+    resize: vertical; /* Permet uniquement le redimensionnement vertical */
+    min-height: 100px;
+}
+
+/*==========================================================
+  4. BOUTONS RADIO (SOUHAIT)
+==========================================================*/
+fieldset p {
+    /* Conteneur des options de souhait */
+    padding: 10px 0;
+    line-height: 1.6;
+}
+
+/* Aligner le texte forte dans le label */
+fieldset strong {
+    color: #007bff; 
+    font-weight: 600;
+}
+
+fieldset p label {
+    /* Labels des boutons radio */
+    display: inline-block; /* Permet au label de s'aligner à côté du radio */
+    margin-left: 8px;
+    margin-top: 5px;
+    cursor: pointer;
+    font-weight: normal;
+}
+
+input[type="radio"] {
+    /* Style de l'élément radio lui-même */
+    transform: scale(1.1); /* Légèrement plus grand */
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+/*==========================================================
+  5. BOUTONS DE SOUMISSION (SUBMIT & RESET)
+==========================================================*/
+form > p {
+    /* Conteneur des boutons */
+    text-align: center;
+    margin-top: 30px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    /* Style général des boutons */
+    padding: 10px 25px;
+    margin: 0 10px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1em;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+input[type="submit"] {
+    /* Bouton d'envoi (primaire) */
+    background-color: #28a745; /* Vert pour l'action positive */
+    color: white;
+}
+
+input[type="submit"]:hover {
+    background-color: #1e7e34;
+}
+
+input[type="reset"] {
+    /* Bouton de réinitialisation (secondaire) */
+    background-color: #f8f9fa;
+    color: #6c757d;
+    border-color: #6c757d;
+}
+
+input[type="reset"]:hover {
+    background-color: #e2e6ea;
+}

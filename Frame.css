@@ -1,0 +1,229 @@
+/*==========================================================
+  0. RESET, FOND ET TYPOGRAPHIE GLOBALE
+==========================================================*/
+:root {
+    /* Palette de Couleurs Minimaliste */
+    --primary-color: #3f51b5; /* Bleu Indigo Profond */
+    --primary-light: #5c6bc0; /* Indigo Clair */
+    --text-dark: #37474f; /* Gris foncé pour le texte */
+    --text-light: #eceff1; /* Gris très clair */
+    --bg-light: #f4f6f8; /* Arrière-plan général */
+    --spacing-unit: 1rem;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+}
+
+.container {
+    /* Conteneur de contenu maximal */
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/*==========================================================
+  1. EN-TÊTE (HEADER) ET NAVIGATION
+==========================================================*/
+header {
+    background-color: #ffffff;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+    padding: var(--spacing-unit) 0;
+    position: sticky; /* Reste en haut à la navigation */
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--primary-color);
+    font-size: 1.8em;
+    font-weight: 800; /* Plus de gras */
+    letter-spacing: -0.5px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 500;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    padding-bottom: 5px; /* Espace pour l'effet de soulignement */
+}
+
+nav ul li a:hover,
+nav ul li a.active { /* Simulation d'un lien actif */
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+}
+
+/*==========================================================
+  2. SECTION HÉRO (HERO) - BANNIÈRE D'ACCUEIL
+==========================================================*/
+.hero {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 100%);
+    color: white;
+    padding: calc(var(--spacing-lg) * 2.5) 0; /* Plus d'espace */
+    text-align: center;
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%); /* Petit décalage dans le bas */
+}
+
+.hero h2 {
+    font-size: 3.5em;
+    font-weight: 900;
+    margin-bottom: var(--spacing-unit);
+    letter-spacing: 1px;
+}
+
+.hero p {
+    font-size: 1.25em;
+    margin-bottom: calc(var(--spacing-unit) * 2);
+    opacity: 0.9;
+}
+
+.btn {
+    display: inline-block;
+    background: white;
+    color: var(--primary-color);
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 50px; /* Bouton arrondi */
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn:hover {
+    background-color: var(--text-light);
+    transform: translateY(-2px);
+}
+
+/*==========================================================
+  3. SECTION DE CONTENU ET CARTES
+==========================================================*/
+.content {
+    padding: var(--spacing-lg) 0;
+    text-align: center;
+}
+
+.content h3 {
+    font-size: 2em;
+    margin-bottom: var(--spacing-lg);
+    color: var(--primary-color);
+    position: relative;
+    display: inline-block;
+}
+
+.content h3::after {
+    /* Soulignement élégant sous le titre */
+    content: '';
+    position: absolute;
+    width: 60%;
+    height: 3px;
+    background-color: var(--primary-light);
+    bottom: -10px;
+    left: 20%;
+    border-radius: 3px;
+}
+
+.cards {
+    display: grid; /* Utilisation de Grid pour un alignement parfait */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-md);
+    margin-top: 30px;
+}
+
+.card {
+    background: #ffffff;
+    padding: var(--spacing-lg);
+    border-radius: 12px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.05);
+    text-align: left;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    border-left: 5px solid transparent;
+}
+
+.card:hover {
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+    border-left-color: var(--primary-color);
+}
+
+.card h4 {
+    color: var(--text-dark);
+    margin-bottom: 10px;
+    font-size: 1.4em;
+    font-weight: 700;
+}
+
+.card p {
+    color: var(--secondary-color);
+    font-size: 0.95em;
+}
+
+/*==========================================================
+  4. PIED DE PAGE (FOOTER)
+==========================================================*/
+footer {
+    background-color: var(--dark-bg);
+    color: var(--text-light);
+    padding: var(--spacing-md) 0;
+    margin-top: 50px;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+/*==========================================================
+  5. ADAPTATIVITÉ (MEDIA QUERIES)
+==========================================================*/
+@media (max-width: 768px) {
+    /* Ajustements pour les mobiles */
+    .hero h2 {
+        font-size: 2.5em;
+    }
+
+    header .container {
+        flex-direction: column; 
+    }
+
+    nav ul {
+        margin-top: 15px;
+        justify-content: center;
+    }
+
+    nav ul li {
+        margin: 0 10px;
+    }
+
+    .content h3 {
+        font-size: 1.8em;
+    }
+}
